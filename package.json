@@ -1,0 +1,12 @@
+{
+  "name": "@infinityxone/garage-sale-automation",
+  "version": "1.0.0",
+  "description": "AI Garage Sale Automation - Multi-platform posting, Playwright crawlers, buyer chat",
+  "main": "src/index.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/InfinityXOneSystems/garage-sale-automation.git"
+  },
+  "author": "Infinity X One Systems",
+  "license": "MIT"
+}
